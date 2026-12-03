@@ -2368,3 +2368,16 @@
 .mail-fallback + .status-note {
   margin-top: 0.5rem;
 }
+
+.dashboard-demo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-top: 1rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+.dashboard-demo-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
