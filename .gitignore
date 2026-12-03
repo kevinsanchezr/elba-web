@@ -33,3 +33,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Investor decks (contain financials, keep out of the public repo)
+ELBA_*.pdf

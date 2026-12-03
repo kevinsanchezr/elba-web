@@ -6,8 +6,15 @@ offline rural settings. Single Russian-language product page served at `/`.
 ## Project architecture
 
 - Keep the ELBA site as a single Russian-language product page at `/`; this preserves a focused presentation for the concept-stage device.
-- Product imagery lives in `public/images/` as WebP. Reference it by absolute
-  path (`/images/<file>.webp`); do not import images as modules.
+- Imagery lives in `public/images/` as WebP, grouped by folder: `product/`
+  (device, receiver, prototype, `hero-frames/`), `scenes/` (illustrations and
+  people), `places/`, `press/`, `promotion/`, `partners/`. Use kebab-case
+  names, reference by absolute path (`/images/<folder>/<file>.webp`); do not
+  import images as modules.
+- Video lives in `public/videos/` as web-optimized MP4 (H.264, `+faststart`),
+  with a WebP poster in `public/images/scenes/`; embed with `preload="none"`.
+- Page content follows the investor deck `ELBA_Startapy_LETI_v4.pdf`; keep
+  figures and wording consistent with it when editing.
 - TanStack Start uses file-based routing — see `src/routes/README.md`. The only
   root layout is `src/routes/__root.tsx`; `routeTree.gen.ts` is auto-generated.
 
