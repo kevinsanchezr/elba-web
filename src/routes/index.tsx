@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { Link, createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import {
   Activity,
@@ -230,6 +230,7 @@ function SiteHeader() {
               {label}
             </a>
           ))}
+          <Link to="/dashboard">Демо</Link>
         </nav>
         <div className="site-header-actions">
           <a className="header-contact" href="#contact" onClick={close}>
@@ -256,6 +257,10 @@ function SiteHeader() {
             <ArrowRight className="size-4" />
           </a>
         ))}
+        <Link to="/dashboard" onClick={close}>
+          Демо панели врача
+          <ArrowRight className="size-4" />
+        </Link>
       </nav>
     </header>
   );
@@ -702,6 +707,9 @@ function Index() {
                 ELBA остаётся модульной платформой: кардиология — первый сценарий применения, а не
                 ограничение системы.
               </small>
+              <Link to="/dashboard" className="dashboard-demo-link">
+                Открыть демо панели врача <ArrowUpRight className="size-4" />
+              </Link>
             </div>
           </div>
         </div>

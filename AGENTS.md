@@ -6,6 +6,10 @@ offline rural settings. Single Russian-language product page served at `/`.
 ## Project architecture
 
 - Keep the ELBA site as a single Russian-language product page at `/`; this preserves a focused presentation for the concept-stage device.
+- Exception: `/dashboard` (`src/routes/dashboard.tsx`) shows the clinician
+  dashboard demo in an iframe. The demo is a self-contained static HTML copied
+  to `public/demo/elba-dashboard.html` from the separate dashboard project; it
+  is linked from the home page nav and the services block.
 - Imagery lives in `public/images/` as WebP, grouped by folder: `product/`
   (device, receiver, prototype, `hero-frames/`), `scenes/` (illustrations and
   people), `places/`, `press/`, `promotion/`, `partners/`. Use kebab-case
